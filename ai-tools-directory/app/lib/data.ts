@@ -77,6 +77,13 @@ export const categories: Category[] = [
     description: 'AI tools for aerospace and space technology',
     icon: '🚀',
     toolCount: 2
+  },
+  {
+    id: 'technology',
+    name: 'Technology & IT',
+    description: 'AI tools for software development, game creation, and IT workflows',
+    icon: '💻',
+    toolCount: 1
   }
 ];
 
@@ -136,6 +143,20 @@ export const featuredTools: Tool[] = [
     logo: '/logos/foreigny.png',
     website: 'https://foreigny.ai',
     tags: ['language', 'translation', 'learning']
+  },
+  {
+    id: 'roblox-gui-maker',
+    name: 'Roblox GUI Maker',
+    description: 'Free AI-assisted Roblox Studio GUI planner for ScreenGui layouts, HUD menus, and Lua UI starter code.',
+    shortDescription: 'Roblox Studio GUI planner and Lua UI starter code',
+    category: categories[11], // Technology & IT
+    pricing: 'free',
+    features: ['ScreenGui Planning', 'Lua UI Starter Code', 'Game UI Layouts'],
+    rating: 4.6,
+    expertRated: false,
+    logo: '/logos/roblox-gui-maker.png',
+    website: 'https://robloxguimaker.dev/',
+    tags: ['roblox', 'lua', 'game-ui']
   }
 ];
 
