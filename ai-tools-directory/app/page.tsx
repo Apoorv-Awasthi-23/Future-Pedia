@@ -25,7 +25,7 @@ export default function Home() {
       <section className="bg-gradient-to-br from-blue-600 via-purple-600 to-blue-800 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-6xl font-bold mb-6">
-            Discover, compare, and choose from 24+ curated AI tools across 11 professional categories
+            Discover, compare, and choose from 25+ curated AI tools across 12 professional categories
           </h1>
           <p className="text-xl md:text-2xl mb-8 text-blue-100">
             From students to space personnel, find the perfect AI solution for your needs.
