@@ -124,6 +124,20 @@ export const featuredTools: Tool[] = [
     tags: ['video', 'avatar', 'content']
   },
   {
+    id: 'telo',
+    name: 'Telo',
+    description: 'AI wellness reflection app that turns Apple Health context into daily body-state check-ins',
+    shortDescription: 'AI wellness reflection',
+    category: categories[9], // Healthcare & Medical
+    pricing: 'freemium',
+    features: ['Apple Health Context', 'Daily Reflection', 'Wellness Insights'],
+    rating: 4.7,
+    expertRated: false,
+    logo: '/logos/telo.png',
+    website: 'https://blynkai.app/telo/',
+    tags: ['wellness', 'health', 'reflection']
+  },
+  {
     id: 'foreigny',
     name: 'Foreigny',
     description: 'AI-powered language learning and translation tool',
